@@ -1,0 +1,8 @@
+{
+  "name": "AP Schools · E-Diary & Management System",
+  "description": "Digital Mana Badi official digital assistant for Teachers, Cooks, and Head Masters across Andhra Pradesh schools.",
+  "permissions": [],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
